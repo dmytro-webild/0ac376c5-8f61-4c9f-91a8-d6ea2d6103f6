@@ -46,7 +46,7 @@ export default function HomePage() {
         <NavbarLayoutFloatingInline
           brandName="TOMAN"
           navItems={navItems.map((item) => ({ name: item.name, id: item.id }))}
-          button={{ text: "Sign In", href: "/signin" }}
+          button={{ text: "Enter TOMAN Now", href: "/signin" }}
           animateOnLoad={true}
         />
       </div>
@@ -60,7 +60,7 @@ export default function HomePage() {
           tagIcon={Lock}
           tagAnimation="blur-reveal"
           buttons={[
-            { text: "Sign In", href: "/signin" },
+            { text: "Enter TOMAN Now", href: "/signin" },
             { text: "New Member?", href: "/signup" },
           ]}
           buttonAnimation="slide-up"
