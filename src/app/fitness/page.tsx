@@ -58,7 +58,7 @@ export default function FitnessPage() {
             { title: "Solo Leveling Coach", description: "Anime-inspired progression system with level-ups", icon: TrendingUp },
             { title: "Gang Fitness Challenges", description: "Compete with your crew in fitness battles", icon: Heart },
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/solo-leveling-inspired-ai-fitness-coach--1772608678724-3227ca49.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/solo-leveling-inspired-ai-fitness-coach--1772608678724-3227ca49.png?_wi=2"
           imageAlt="AI Fitness Coach"
           mediaAnimation="slide-up"
           textboxLayout="default"
@@ -76,12 +76,12 @@ export default function FitnessPage() {
           tagIcon={Dumbbell}
           tagAnimation="blur-reveal"
           products={[
-            { id: "easy", name: "Easy Level", price: "10 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-easy-level-1772608682247-30c0065c.png", imageAlt: "Beginner Workout" },
-            { id: "medium", name: "Medium Challenge", price: "30 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-medium-lev-1772608678672-4546580b.png", imageAlt: "Intermediate Workout" },
-            { id: "hard", name: "Hard Intense", price: "50 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/challenging-fitness-workout-interface-fo-1772608679161-cf19c1b9.png", imageAlt: "Advanced Workout" },
-            { id: "pro", name: "Pro Elite", price: "80 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-fitness-workout-interface-f-1772608678578-0447ad28.png", imageAlt: "Professional Workout" },
-            { id: "expert", name: "Expert Master", price: "100 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/expert-level-fitness-workout-interface-f-1772608684101-476f38bf.png", imageAlt: "Expert Workout" },
-            { id: "coaching", name: "Solo Leveling AI", price: "Personalized", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/solo-leveling-inspired-ai-fitness-coach--1772608678724-3227ca49.png", imageAlt: "AI Coach" },
+            { id: "easy", name: "Easy Level", price: "10 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-easy-level-1772608682247-30c0065c.png?_wi=4", imageAlt: "Beginner Workout" },
+            { id: "medium", name: "Medium Challenge", price: "30 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-medium-lev-1772608678672-4546580b.png?_wi=2", imageAlt: "Intermediate Workout" },
+            { id: "hard", name: "Hard Intense", price: "50 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/challenging-fitness-workout-interface-fo-1772608679161-cf19c1b9.png?_wi=2", imageAlt: "Advanced Workout" },
+            { id: "pro", name: "Pro Elite", price: "80 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-fitness-workout-interface-f-1772608678578-0447ad28.png?_wi=2", imageAlt: "Professional Workout" },
+            { id: "expert", name: "Expert Master", price: "100 Reps", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/expert-level-fitness-workout-interface-f-1772608684101-476f38bf.png?_wi=2", imageAlt: "Expert Workout" },
+            { id: "coaching", name: "Solo Leveling AI", price: "Personalized", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/solo-leveling-inspired-ai-fitness-coach--1772608678724-3227ca49.png?_wi=3", imageAlt: "AI Coach" },
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -100,10 +100,10 @@ export default function FitnessPage() {
           tagIcon={TrendingUp}
           tagAnimation="blur-reveal"
           metrics={[
-            { id: "total-workouts", value: "500K+", title: "Total Workouts", description: "Fitness sessions completed by our community", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/expert-level-fitness-workout-interface-f-1772608684101-476f38bf.png", imageAlt: "Workouts Completed" },
-            { id: "calories-burned", value: "50M+", title: "Calories Burned", description: "Total energy expended across all workouts", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-fitness-workout-interface-f-1772608678578-0447ad28.png", imageAlt: "Calories Burned" },
-            { id: "active-athletes", value: "100K+", title: "Active Athletes", description: "Community members training regularly", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-medium-lev-1772608678672-4546580b.png", imageAlt: "Active Members" },
-            { id: "level-ups", value: "50K+", title: "Level Ups Achieved", description: "Members progressing through fitness levels", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/solo-leveling-inspired-ai-fitness-coach--1772608678724-3227ca49.png", imageAlt: "Level Ups" },
+            { id: "total-workouts", value: "500K+", title: "Total Workouts", description: "Fitness sessions completed by our community", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/expert-level-fitness-workout-interface-f-1772608684101-476f38bf.png?_wi=3", imageAlt: "Workouts Completed" },
+            { id: "calories-burned", value: "50M+", title: "Calories Burned", description: "Total energy expended across all workouts", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-fitness-workout-interface-f-1772608678578-0447ad28.png?_wi=3", imageAlt: "Calories Burned" },
+            { id: "active-athletes", value: "100K+", title: "Active Athletes", description: "Community members training regularly", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-medium-lev-1772608678672-4546580b.png?_wi=3", imageAlt: "Active Members" },
+            { id: "level-ups", value: "50K+", title: "Level Ups Achieved", description: "Members progressing through fitness levels", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/solo-leveling-inspired-ai-fitness-coach--1772608678724-3227ca49.png?_wi=4", imageAlt: "Level Ups" },
           ]}
           animationType="slide-up"
           textboxLayout="default"

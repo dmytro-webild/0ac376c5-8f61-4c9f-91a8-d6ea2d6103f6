@@ -57,12 +57,12 @@ export default function SignInPage() {
           ]}
           buttonAnimation="slide-up"
           carouselItems={[
-            { id: "carousel-1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/stylized-tokyo-revengers-inspired-sign-i-1772608677632-f71182f4.png", imageAlt: "TOMAN Sign In Portal" },
-            { id: "carousel-2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/interactive-tic-tac-toe-game-board-inter-1772608678045-ef3445da.png", imageAlt: "Gaming Experience" },
-            { id: "carousel-3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/modern-chat-interface-with-message-bubbl-1772608679968-e5b4136c.png", imageAlt: "Crew Communication" },
+            { id: "carousel-1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/stylized-tokyo-revengers-inspired-sign-i-1772608677632-f71182f4.png?_wi=2", imageAlt: "TOMAN Sign In Portal" },
+            { id: "carousel-2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/interactive-tic-tac-toe-game-board-inter-1772608678045-ef3445da.png?_wi=3", imageAlt: "Gaming Experience" },
+            { id: "carousel-3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/modern-chat-interface-with-message-bubbl-1772608679968-e5b4136c.png?_wi=3", imageAlt: "Crew Communication" },
             { id: "carousel-4", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/video-calling-interface-with-multiple-pa-1772608681049-6152de30.png", imageAlt: "Video Connection" },
-            { id: "carousel-5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-easy-level-1772608682247-30c0065c.png", imageAlt: "Fitness Tracking" },
-            { id: "carousel-6", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/tokyo-revengers-toman-gang-logo-design-w-1772608677756-e1881c03.png", imageAlt: "TOMAN Logo" },
+            { id: "carousel-5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-easy-level-1772608682247-30c0065c.png?_wi=3", imageAlt: "Fitness Tracking" },
+            { id: "carousel-6", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/tokyo-revengers-toman-gang-logo-design-w-1772608677756-e1881c03.png?_wi=2", imageAlt: "TOMAN Logo" },
           ]}
           autoPlay={true}
           autoPlayInterval={4000}
@@ -78,7 +78,7 @@ export default function SignInPage() {
           tagIcon={Lock}
           background={{ variant: "plain" }}
           useInvertedBackground={false}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png?_wi=6"
           imageAlt="TOMAN Secure Portal"
           mediaAnimation="slide-up"
           mediaPosition="right"

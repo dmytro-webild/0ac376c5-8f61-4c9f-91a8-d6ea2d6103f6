@@ -65,12 +65,12 @@ export default function HomePage() {
           ]}
           buttonAnimation="slide-up"
           carouselItems={[
-            { id: "carousel-1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/stylized-tokyo-revengers-inspired-sign-i-1772608677632-f71182f4.png", imageAlt: "TOMAN Sign In" },
-            { id: "carousel-2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/mobile-app-dashboard-interface-showing-s-1772608678317-5cdc12be.png", imageAlt: "TOMAN Dashboard" },
-            { id: "carousel-3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/modern-chat-interface-with-message-bubbl-1772608679968-e5b4136c.png", imageAlt: "TOMAN Chat" },
-            { id: "carousel-4", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/interactive-tic-tac-toe-game-board-inter-1772608678045-ef3445da.png", imageAlt: "TOMAN Games" },
-            { id: "carousel-5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-easy-level-1772608682247-30c0065c.png", imageAlt: "TOMAN Fitness" },
-            { id: "carousel-6", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/tokyo-revengers-toman-gang-logo-design-w-1772608677756-e1881c03.png", imageAlt: "TOMAN Logo" },
+            { id: "carousel-1", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/stylized-tokyo-revengers-inspired-sign-i-1772608677632-f71182f4.png?_wi=1", imageAlt: "TOMAN Sign In" },
+            { id: "carousel-2", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/mobile-app-dashboard-interface-showing-s-1772608678317-5cdc12be.png?_wi=1", imageAlt: "TOMAN Dashboard" },
+            { id: "carousel-3", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/modern-chat-interface-with-message-bubbl-1772608679968-e5b4136c.png?_wi=1", imageAlt: "TOMAN Chat" },
+            { id: "carousel-4", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/interactive-tic-tac-toe-game-board-inter-1772608678045-ef3445da.png?_wi=1", imageAlt: "TOMAN Games" },
+            { id: "carousel-5", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-easy-level-1772608682247-30c0065c.png?_wi=1", imageAlt: "TOMAN Fitness" },
+            { id: "carousel-6", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/tokyo-revengers-toman-gang-logo-design-w-1772608677756-e1881c03.png?_wi=1", imageAlt: "TOMAN Logo" },
           ]}
           autoPlay={true}
           autoPlayInterval={3000}
@@ -92,7 +92,7 @@ export default function HomePage() {
             { title: "AI Fitness Coach", description: "Solo Leveling powered workout tracking and progression", icon: Dumbbell },
             { title: "Gang Management", description: "Build and manage your crew with hierarchies", icon: Users },
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/mobile-app-dashboard-interface-showing-s-1772608678317-5cdc12be.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/mobile-app-dashboard-interface-showing-s-1772608678317-5cdc12be.png?_wi=2"
           imageAlt="TOMAN Home Dashboard"
           mediaAnimation="slide-up"
           textboxLayout="default"
@@ -115,7 +115,7 @@ export default function HomePage() {
             { id: "chess-master", title: "Chess Master", content: "Play classic chess with AI or real opponents. Choose difficulty levels, analyze games, and improve your rating. Features tournament mode, puzzle challenges, and spectator mode." },
             { id: "xo-arena", title: "X-O Arena", content: "Extended Tic-Tac-Toe gameplay with larger boards and advanced tactics. Team battles, timed rounds, and special power-ups create intense competitive matches." },
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/interactive-tic-tac-toe-game-board-inter-1772608678045-ef3445da.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/interactive-tic-tac-toe-game-board-inter-1772608678045-ef3445da.png?_wi=2"
           imageAlt="TOMAN Gaming"
           mediaAnimation="slide-up"
           mediaPosition="right"
@@ -138,7 +138,7 @@ export default function HomePage() {
             { title: "Media Sharing", description: "Share photos, videos, and files directly in chat", icon: MessageCircle },
             { title: "Message Search", description: "Find any past conversation with powerful search functionality", icon: MessageCircle },
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/modern-chat-interface-with-message-bubbl-1772608679968-e5b4136c.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/modern-chat-interface-with-message-bubbl-1772608679968-e5b4136c.png?_wi=2"
           imageAlt="TOMAN Chat Interface"
           mediaAnimation="slide-up"
           textboxLayout="default"
@@ -157,12 +157,12 @@ export default function HomePage() {
           tagIcon={Dumbbell}
           tagAnimation="blur-reveal"
           products={[
-            { id: "easy-workout", name: "Easy Level Training", price: "10 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-easy-level-1772608682247-30c0065c.png", imageAlt: "Easy Workout - 10 pushups, 10 pull-ups, 10 sit-ups, 10 squats" },
-            { id: "medium-workout", name: "Medium Level Challenge", price: "30 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-medium-lev-1772608678672-4546580b.png", imageAlt: "Medium Workout - 30 pushups, 30 pull-ups, 30 sit-ups, 30 squats" },
-            { id: "hard-workout", name: "Hard Level Intense", price: "50 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/challenging-fitness-workout-interface-fo-1772608679161-cf19c1b9.png", imageAlt: "Hard Workout - 50 pushups, 50 pull-ups, 50 sit-ups, 50 squats" },
-            { id: "pro-workout", name: "Pro Level Elite", price: "80 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-fitness-workout-interface-f-1772608678578-0447ad28.png", imageAlt: "Pro Workout - 80 pushups, 80 pull-ups, 80 sit-ups, 80 squats" },
-            { id: "expert-workout", name: "Expert Level Master", price: "100 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/expert-level-fitness-workout-interface-f-1772608684101-476f38bf.png", imageAlt: "Expert Workout - 100 pushups, 100 pull-ups, 100 sit-ups, 100 squats" },
-            { id: "solo-leveling", name: "Solo Leveling AI Coach", price: "Personalized Training", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/solo-leveling-inspired-ai-fitness-coach--1772608678724-3227ca49.png", imageAlt: "Solo Leveling AI Fitness Coach" },
+            { id: "easy-workout", name: "Easy Level Training", price: "10 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-easy-level-1772608682247-30c0065c.png?_wi=2", imageAlt: "Easy Workout - 10 pushups, 10 pull-ups, 10 sit-ups, 10 squats" },
+            { id: "medium-workout", name: "Medium Level Challenge", price: "30 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/fitness-workout-interface-for-medium-lev-1772608678672-4546580b.png?_wi=1", imageAlt: "Medium Workout - 30 pushups, 30 pull-ups, 30 sit-ups, 30 squats" },
+            { id: "hard-workout", name: "Hard Level Intense", price: "50 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/challenging-fitness-workout-interface-fo-1772608679161-cf19c1b9.png?_wi=1", imageAlt: "Hard Workout - 50 pushups, 50 pull-ups, 50 sit-ups, 50 squats" },
+            { id: "pro-workout", name: "Pro Level Elite", price: "80 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-fitness-workout-interface-f-1772608678578-0447ad28.png?_wi=1", imageAlt: "Pro Workout - 80 pushups, 80 pull-ups, 80 sit-ups, 80 squats" },
+            { id: "expert-workout", name: "Expert Level Master", price: "100 Reps x 4 Exercises", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/expert-level-fitness-workout-interface-f-1772608684101-476f38bf.png?_wi=1", imageAlt: "Expert Workout - 100 pushups, 100 pull-ups, 100 sit-ups, 100 squats" },
+            { id: "solo-leveling", name: "Solo Leveling AI Coach", price: "Personalized Training", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/solo-leveling-inspired-ai-fitness-coach--1772608678724-3227ca49.png?_wi=1", imageAlt: "Solo Leveling AI Fitness Coach" },
           ]}
           gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
@@ -181,10 +181,10 @@ export default function HomePage() {
           tagIcon={Crown}
           tagAnimation="blur-reveal"
           members={[
-            { id: "gang-leader", name: "Gang Leader", role: "Executive", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png", imageAlt: "Gang Leader" },
-            { id: "vice-commander", name: "Vice Commander", role: "Management", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png", imageAlt: "Vice Commander" },
-            { id: "captain", name: "Squad Captain", role: "Leadership", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png", imageAlt: "Squad Captain" },
-            { id: "member", name: "Crew Member", role: "Active", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png", imageAlt: "Crew Member" },
+            { id: "gang-leader", name: "Gang Leader", role: "Executive", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png?_wi=1", imageAlt: "Gang Leader" },
+            { id: "vice-commander", name: "Vice Commander", role: "Management", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png?_wi=2", imageAlt: "Vice Commander" },
+            { id: "captain", name: "Squad Captain", role: "Leadership", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png?_wi=3", imageAlt: "Squad Captain" },
+            { id: "member", name: "Crew Member", role: "Active", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png?_wi=4", imageAlt: "Crew Member" },
           ]}
           gridVariant="four-items-2x2-equal-grid"
           animationType="scale-rotate"
@@ -203,10 +203,10 @@ export default function HomePage() {
           tagIcon={Settings}
           tagAnimation="blur-reveal"
           metrics={[
-            { id: "active-users", value: "50K+", title: "Active Users", description: "Online and engaged members across all platforms", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-admin-control-panel-with-us-1772608678550-119cfad9.png", imageAlt: "Active Users" },
-            { id: "daily-matches", value: "25K", title: "Daily Game Matches", description: "Competitive gaming sessions played daily", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-admin-control-panel-with-us-1772608678550-119cfad9.png", imageAlt: "Game Matches" },
-            { id: "system-uptime", value: "99.9%", title: "System Uptime", description: "Continuous platform availability and reliability", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-admin-control-panel-with-us-1772608678550-119cfad9.png", imageAlt: "System Uptime" },
-            { id: "total-gangs", value: "5K+", title: "Active Gangs", description: "Community-built organizations and crews", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-admin-control-panel-with-us-1772608678550-119cfad9.png", imageAlt: "Total Gangs" },
+            { id: "active-users", value: "50K+", title: "Active Users", description: "Online and engaged members across all platforms", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-admin-control-panel-with-us-1772608678550-119cfad9.png?_wi=1", imageAlt: "Active Users" },
+            { id: "daily-matches", value: "25K", title: "Daily Game Matches", description: "Competitive gaming sessions played daily", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-admin-control-panel-with-us-1772608678550-119cfad9.png?_wi=2", imageAlt: "Game Matches" },
+            { id: "system-uptime", value: "99.9%", title: "System Uptime", description: "Continuous platform availability and reliability", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-admin-control-panel-with-us-1772608678550-119cfad9.png?_wi=3", imageAlt: "System Uptime" },
+            { id: "total-gangs", value: "5K+", title: "Active Gangs", description: "Community-built organizations and crews", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/professional-admin-control-panel-with-us-1772608678550-119cfad9.png?_wi=4", imageAlt: "Total Gangs" },
           ]}
           animationType="slide-up"
           textboxLayout="default"
@@ -224,9 +224,9 @@ export default function HomePage() {
           tagIcon={Star}
           tagAnimation="blur-reveal"
           testimonials={[
-            { id: "testimonial-1", name: "Takashi", role: "Gang Leader", company: "Midnight Crew", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/user-profile-page-showing-gaming-stats-f-1772608679175-7626a519.png", imageAlt: "Takashi" },
-            { id: "testimonial-2", name: "Yuki", role: "Fitness Coach", company: "Elite Trainers", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/user-profile-page-showing-gaming-stats-f-1772608679175-7626a519.png", imageAlt: "Yuki" },
-            { id: "testimonial-3", name: "Akira", role: "Gaming Streamer", company: "Pro Gamers", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/user-profile-page-showing-gaming-stats-f-1772608679175-7626a519.png", imageAlt: "Akira" },
+            { id: "testimonial-1", name: "Takashi", role: "Gang Leader", company: "Midnight Crew", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/user-profile-page-showing-gaming-stats-f-1772608679175-7626a519.png?_wi=1", imageAlt: "Takashi" },
+            { id: "testimonial-2", name: "Yuki", role: "Fitness Coach", company: "Elite Trainers", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/user-profile-page-showing-gaming-stats-f-1772608679175-7626a519.png?_wi=2", imageAlt: "Yuki" },
+            { id: "testimonial-3", name: "Akira", role: "Gaming Streamer", company: "Pro Gamers", rating: 5, imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/user-profile-page-showing-gaming-stats-f-1772608679175-7626a519.png?_wi=3", imageAlt: "Akira" },
           ]}
           kpiItems={[
             { value: "100K+", label: "Community Members" },
@@ -275,7 +275,7 @@ export default function HomePage() {
           tagIcon={Mail}
           background={{ variant: "sparkles-gradient" }}
           useInvertedBackground={false}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ATFDiuFwSrJsAngjXWhWZAgluu/gang-management-dashboard-showing-member-1772608681202-8f50d20f.png?_wi=5"
           imageAlt="TOMAN Community"
           mediaAnimation="slide-up"
           mediaPosition="right"
